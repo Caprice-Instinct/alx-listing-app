@@ -1,8 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# ALX Listing App
+
+A modern Airbnb clone listing page built with Next.js, TypeScript, and Tailwind CSS.
+
+## Project Description
+
+The ALX Listing App is a property listing application designed to showcase various accommodations, similar to Airbnb. This project demonstrates modern web development practices using Next.js for server-side rendering, TypeScript for type safety, and Tailwind CSS for responsive styling.
+
+### Key Features
+
+- Responsive property listing page
+- Reusable UI components (Card, Button)
+- Type-safe development with TypeScript
+- Modern styling with Tailwind CSS
+- Optimized performance with Next.js
+
+## Project Structure
+
+```
+alx-listing-app/
+├── components/          # Reusable React components
+│   └── common/         # Common UI components
+│       ├── Card.tsx    # Property card component for displaying listings
+│       └── Button.tsx  # Reusable button component
+├── interfaces/         # TypeScript type definitions
+│   └── index.ts       # Interface definitions for props and data models
+├── constants/          # Application constants
+│   └── index.ts       # Reusable constants (API URLs, configuration, UI text)
+├── public/            # Static assets
+│   └── assets/        # Images, SVGs, and other media files
+├── pages/             # Next.js pages (using Pages Router)
+│   ├── _app.tsx       # Custom App component
+│   ├── _document.tsx  # Custom Document component
+│   └── index.tsx      # Home page
+├── styles/            # Global styles
+│   └── globals.css    # Global CSS with Tailwind directives
+└── README.md          # Project documentation
+```
+
+### Directory Purposes
+
+- **components/**: Contains all reusable React components. The `common/` subdirectory houses UI components used throughout the application.
+- **interfaces/**: Stores TypeScript interfaces and type definitions to ensure type safety across the project.
+- **constants/**: Holds constant values such as API endpoints, configuration settings, and reusable text strings.
+- **public/assets/**: Contains static assets like images and SVG files that are publicly accessible.
+- **pages/**: Next.js pages directory using the Pages Router for file-based routing.
+- **styles/**: Global styles and Tailwind CSS configuration.
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm, yarn, or pnpm
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd alx-listing-app
+```
+
+2. Install dependencies:
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+### Running the Development Server
+
+Start the development server:
 
 ```bash
 npm run dev
@@ -10,31 +80,70 @@ npm run dev
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+### Building for Production
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+Create an optimized production build:
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+```bash
+npm run build
+# or
+yarn build
+# or
+pnpm build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Start the production server:
 
-## Learn More
+```bash
+npm start
+# or
+yarn start
+# or
+pnpm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Available Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+- `npm run dev` - Starts the development server
+- `npm run build` - Creates an optimized production build
+- `npm start` - Runs the production server
+- `npm run lint` - Runs ESLint to check code quality
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Technology Stack
 
-## Deploy on Vercel
+- **Framework**: Next.js 16
+- **Language**: TypeScript
+- **React**: React 19
+- **Styling**: Tailwind CSS v4
+- **Linting**: ESLint with Next.js configuration
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Development Guidelines
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+- Use TypeScript for all new files to ensure type safety
+- Follow the existing project structure when adding new components
+- Use Tailwind CSS utility classes for styling
+- Keep components reusable and modular
+- Place shared interfaces in the `interfaces/` directory
+- Store reusable constants in the `constants/` directory
+
+## Contributing
+
+When contributing to this project:
+
+1. Follow the established code structure
+2. Ensure all TypeScript types are properly defined
+3. Test components in different screen sizes
+4. Run `npm run lint` before committing
+5. Write clear commit messages
+
+## License
+
+This project is part of the ALX Software Engineering Program.
+
+## Repository
+
+**GitHub repository**: alx-listing-app
